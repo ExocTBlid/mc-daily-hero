@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-29",
+  "title": "Wonder Man Leadership Star Power",
+  "hero_code": "58001a",
+  "hero_name": "Wonder Man",
+  "aspects": [
+    "leadership"
+  ],
+  "summary": "This leadership build clears schemes with repeated Bait and Switch plus hero thwart tools while allies summoned through Make the Call and Suit Up deliver the damage plan. Economy stays online via Helicarrier, flexible basic resources, Command Team, and Resource Reserve so the board never stalls. Signature upgrades and Cameo keep the Hollywood package efficient at a clean 40 cards.",
+  "slots": {
+    "12015": 2,
+    "15030": 3,
+    "21018": 1,
+    "23016": 2,
+    "40018": 1,
+    "45015": 1,
+    "45017": 2,
+    "53021": 1,
+    "58002": 1,
+    "58003": 3,
+    "58004": 2,
+    "58005": 3,
+    "58006": 2,
+    "58007": 1,
+    "58008": 1,
+    "58009": 1,
+    "58010": 1,
+    "58011": 1,
+    "58031": 1,
+    "59024": 1,
+    "01067": 1,
+    "01071": 3,
+    "01074": 1,
+    "04017": 1,
+    "01087": 1,
+    "01088": 1,
+    "01089": 1,
+    "01092": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}

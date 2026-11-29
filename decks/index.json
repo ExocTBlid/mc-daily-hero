@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "Wonder Man Leadership Star Power",
+    "hero_name": "Wonder Man",
+    "hero_code": "58001a",
+    "aspects": [
+      "leadership"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-11-28",
     "title": "Adamantium Justice",
     "hero_name": "Wolverine",
