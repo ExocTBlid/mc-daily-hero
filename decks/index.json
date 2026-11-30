@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "Spectrum Form Aggression",
+    "hero_name": "Spectrum",
+    "hero_code": "21001a",
+    "aspects": [
+      "aggression"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-11-29",
     "title": "Wonder Man Leadership Star Power",
     "hero_name": "Wonder Man",

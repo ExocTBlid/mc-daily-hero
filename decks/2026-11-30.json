@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-30",
+  "title": "Spectrum Form Aggression",
+  "hero_code": "21001a",
+  "hero_name": "Spectrum",
+  "aspects": [
+    "aggression"
+  ],
+  "summary": "This build cycles Spectrum forms for flexible answers while aggression events and allies deliver a clear damage plan through repeated attacks and big hits. Thwart coverage comes from cheap scheme removal and side pressure so the board never snowballs. Economy is backed by aggression resources and a Helicarrier to keep forms and events online every turn.",
+  "slots": {
+    "10013": 1,
+    "10014": 2,
+    "13012": 1,
+    "16043": 2,
+    "18011": 1,
+    "18013": 1,
+    "19030": 1,
+    "21002": 1,
+    "21003": 1,
+    "21004": 1,
+    "21005": 1,
+    "21006": 2,
+    "21007": 3,
+    "21008": 3,
+    "21009": 3,
+    "21010": 3,
+    "21041": 1,
+    "25019": 2,
+    "01050": 1,
+    "01052": 3,
+    "01053": 2,
+    "01054": 2,
+    "09037": 2,
+    "01055": 2,
+    "01092": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
