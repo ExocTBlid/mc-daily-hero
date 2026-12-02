@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-01",
+  "title": "Chi Guard Iron Fist",
+  "hero_code": "64001a",
+  "hero_name": "Iron Fist",
+  "aspects": [
+    "protection"
+  ],
+  "summary": "This protection build leans on counter combat and martial upgrades to turn defense into steady damage while Deep Breathing and sticky allies pressure schemes. Bait and Switch plus low-cost thwart events cover the threat race, and Helicarrier with flexible basic resources keeps the chi engine online. The package stays lean at forty cards so every draw advances either setup, mitigation, or a finishing blow.",
+  "slots": {
+    "15030": 2,
+    "26018": 2,
+    "28019": 2,
+    "40060": 1,
+    "60029": 1,
+    "62023": 1,
+    "64002": 3,
+    "64003": 1,
+    "64004": 2,
+    "64005": 2,
+    "64006": 1,
+    "64007": 1,
+    "64008": 1,
+    "64009": 1,
+    "64010": 1,
+    "64011": 1,
+    "64012": 1,
+    "64013": 1,
+    "64018": 1,
+    "64020": 2,
+    "64021": 1,
+    "64023": 3,
+    "64025": 1,
+    "01077": 3,
+    "01092": 1,
+    "01081": 1,
+    "09020": 1,
+    "01078": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}

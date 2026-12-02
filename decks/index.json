@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "Chi Guard Iron Fist",
+    "hero_name": "Iron Fist",
+    "hero_code": "64001a",
+    "aspects": [
+      "protection"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-11-30",
     "title": "Spectrum Form Aggression",
     "hero_name": "Spectrum",
