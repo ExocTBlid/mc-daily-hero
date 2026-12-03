@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "Gamora Justice Tempo",
+    "hero_name": "Gamora",
+    "hero_code": "18001a",
+    "aspects": [
+      "justice"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-01",
     "title": "Chi Guard Iron Fist",
     "hero_name": "Iron Fist",
