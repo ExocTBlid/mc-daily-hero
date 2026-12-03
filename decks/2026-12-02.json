@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-02",
+  "title": "Ironheart Leadership Protocol",
+  "hero_code": "29001a",
+  "hero_name": "Ironheart",
+  "aspects": [
+    "leadership"
+  ],
+  "summary": "This leadership build clears schemes with ally bodies, Push Ahead, and Emergency while Photon Beam plus Go All Out drive consistent villain damage. Resource cards, Helicarrier, Mansion, and Make the Call fuel repeated ally deployment and hand refill. Signature tech and Stroke of Genius keep both the thwart and attack lines stable throughout the game.",
+  "slots": {
+    "13024": 1,
+    "21018": 1,
+    "29004": 1,
+    "29005": 2,
+    "29006": 3,
+    "29007": 2,
+    "29008": 1,
+    "29009": 2,
+    "29010": 1,
+    "29011": 1,
+    "29012": 1,
+    "29013": 1,
+    "29017": 2,
+    "29018": 2,
+    "33011": 1,
+    "40027": 1,
+    "49019": 2,
+    "01071": 2,
+    "01072": 2,
+    "01067": 1,
+    "01092": 1,
+    "01091": 1,
+    "01066": 1,
+    "03013": 1,
+    "01074": 2,
+    "01085": 2,
+    "04012": 1,
+    "01089": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
