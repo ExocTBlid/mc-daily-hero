@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "Wakandan Aggression",
+    "hero_name": "Black Panther",
+    "hero_code": "01040a",
+    "aspects": [
+      "aggression"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-03",
     "title": "Gamora Justice Tempo",
     "hero_name": "Gamora",
