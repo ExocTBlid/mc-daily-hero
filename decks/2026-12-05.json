@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-05",
+  "title": "X-23 Honey Badger Protection",
+  "hero_code": "43001a",
+  "hero_name": "X-23",
+  "aspects": [
+    "protection"
+  ],
+  "summary": "This Protection build leans on efficient thwart events and ally presence to clear schemes while regenerating through tough turns. Damage comes from claw upgrades, counterattacks, and steady punches after defenses resolve. Resource generation and cheap draws keep the engine online so you can re-establish board and keep pressure without going over 40.",
+  "slots": {
+    "12033": 1,
+    "14015": 2,
+    "15030": 3,
+    "16014": 2,
+    "18031": 2,
+    "32014": 2,
+    "40060": 2,
+    "43002": 1,
+    "43003": 1,
+    "43004": 2,
+    "43005": 3,
+    "43006": 2,
+    "43007": 1,
+    "43008": 1,
+    "43009": 1,
+    "43010": 1,
+    "43011": 1,
+    "43012": 2,
+    "01077": 3,
+    "05014": 2,
+    "01081": 2,
+    "01079": 2,
+    "01092": 2
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}

@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "X-23 Honey Badger Protection",
+    "hero_name": "X-23",
+    "hero_code": "43001a",
+    "aspects": [
+      "protection"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-04",
     "title": "Wakandan Aggression",
     "hero_name": "Black Panther",
