@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-06",
+  "title": "Wasp Precision Justice",
+  "hero_code": "13001a",
+  "hero_name": "Wasp",
+  "aspects": [
+    "justice"
+  ],
+  "summary": "Justice thwart events keep schemes under control while Wasp’s size kit and attack pieces push steady damage. Cheap resources and a high-value support fuel consistent plays each round. The package pivots cleanly between board clear and villain pressure without bloating past forty.",
+  "slots": {
+    "13002": 1,
+    "13003": 2,
+    "13004": 3,
+    "13005": 2,
+    "13006": 2,
+    "13007": 2,
+    "13008": 1,
+    "13009": 1,
+    "13010": 1,
+    "15013": 2,
+    "15015": 3,
+    "01060": 3,
+    "04049": 3,
+    "09038": 3,
+    "01061": 3,
+    "08013": 2,
+    "05031": 2,
+    "01062": 2,
+    "01092": 1,
+    "01063": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}

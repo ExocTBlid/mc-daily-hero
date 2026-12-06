@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Wasp Precision Justice",
+    "hero_name": "Wasp",
+    "hero_code": "13001a",
+    "aspects": [
+      "justice"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-05",
     "title": "X-23 Honey Badger Protection",
     "hero_name": "X-23",
