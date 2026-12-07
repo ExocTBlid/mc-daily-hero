@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "Magneto- leadership 2 12-6-26",
+    "hero_name": "Magneto",
+    "hero_code": "49001a",
+    "aspects": [
+      "leadership"
+    ],
+    "source": "marvelcdb"
+  },
+  {
     "date": "2026-12-06",
     "title": "Wasp Precision Justice",
     "hero_name": "Wasp",
