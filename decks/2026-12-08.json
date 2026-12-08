@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-08",
+  "title": "Nova Aggression: Nova Force Storm",
+  "hero_code": "28001a",
+  "hero_name": "Nova",
+  "aspects": [
+    "aggression"
+  ],
+  "summary": "Efficient thwart events and low-cost allies clear schemes quickly while signature aggression attacks and combat upgrades pile on damage. Helicarrier with Everyday Hero and aggression resources keep the hand and board fueled for multi-action turns. Fluid Motion and Combat Training tighten every strike so Nova finishes villains at high speed.",
+  "slots": {
+    "13012": 1,
+    "16043": 2,
+    "21041": 1,
+    "25019": 1,
+    "28002": 1,
+    "28003": 2,
+    "28004": 3,
+    "28005": 3,
+    "28006": 2,
+    "28007": 2,
+    "28008": 1,
+    "28009": 1,
+    "28010": 1,
+    "28013": 2,
+    "28014": 2,
+    "28016": 1,
+    "28019": 2,
+    "40060": 2,
+    "01084": 1,
+    "04040": 1,
+    "01055": 2,
+    "01092": 2,
+    "01057": 2,
+    "01052": 2
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
