@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Feline Precinct Guard",
+    "hero_name": "Tigra",
+    "hero_code": "56001a",
+    "aspects": [
+      "protection"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-08",
     "title": "Nova Aggression: Nova Force Storm",
     "hero_name": "Nova",

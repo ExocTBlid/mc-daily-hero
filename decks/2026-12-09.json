@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-09",
+  "title": "Feline Precinct Guard",
+  "hero_code": "56001a",
+  "hero_name": "Tigra",
+  "aspects": [
+    "protection"
+  ],
+  "summary": "Tigra leans on protection tricks and signature claw pressure to stay safe while chipping schemes with efficient thwart events and ally support. Counter attacks plus her built-in damage pieces finish enemies once the board is stable. Resource generators and a Helicarrier keep the hand fueled so the cat never runs dry.",
+  "slots": {
+    "15030": 3,
+    "18031": 2,
+    "26018": 1,
+    "31014": 1,
+    "40060": 1,
+    "56002": 1,
+    "56003": 1,
+    "56004": 1,
+    "56005": 2,
+    "56006": 2,
+    "56007": 3,
+    "56008": 3,
+    "56009": 2,
+    "64013": 1,
+    "01075": 1,
+    "09014": 1,
+    "01088": 1,
+    "01089": 1,
+    "01090": 1,
+    "01079": 2,
+    "01092": 2,
+    "01077": 3,
+    "03033": 1,
+    "01081": 2,
+    "01082": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
