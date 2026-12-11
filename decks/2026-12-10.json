@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10",
+  "title": "Drax - Justice Carve and Clear",
+  "hero_code": "19001a",
+  "hero_name": "Drax",
+  "aspects": [
+    "justice"
+  ],
+  "summary": "Drax leans on Justice events and upgrades to keep schemes in check while his signature knives and attacks push steady villain damage. Resource cards plus Helicarrier and Interrogation Room keep the hand and board fueled for consistent double-duty turns. A handful of allies add flexible thwart or damage when the board needs a swing.",
+  "slots": {
+    "16019": 1,
+    "19002": 1,
+    "19003": 2,
+    "19004": 2,
+    "19005": 2,
+    "19006": 2,
+    "19007": 2,
+    "19008": 1,
+    "19009": 1,
+    "19010": 1,
+    "19011": 1,
+    "19020": 1,
+    "22015": 2,
+    "01059": 1,
+    "04049": 2,
+    "01060": 2,
+    "09038": 2,
+    "05031": 2,
+    "01087": 2,
+    "01065": 2,
+    "01088": 1,
+    "01089": 1,
+    "01090": 1,
+    "01062": 2,
+    "01092": 1,
+    "01063": 2
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
