@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Spider-Woman",
+    "hero_name": "Spider-Woman",
+    "hero_code": "04031a",
+    "aspects": [
+      "aggression",
+      "justice"
+    ],
+    "source": "marvelcdb"
+  },
+  {
     "date": "2026-12-11",
     "title": "Nebula: Cutthroat Corps",
     "hero_name": "Nebula",
