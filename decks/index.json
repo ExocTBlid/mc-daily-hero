@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Nebula: Cutthroat Corps",
+    "hero_name": "Nebula",
+    "hero_code": "22001a",
+    "aspects": [
+      "pool"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-10",
     "title": "Drax - Justice Carve and Clear",
     "hero_name": "Drax",
