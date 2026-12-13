@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Kitty's X-Command",
+    "hero_name": "Shadowcat",
+    "hero_code": "32030a",
+    "aspects": [
+      "leadership"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-12",
     "title": "Spider-Woman",
     "hero_name": "Spider-Woman",
