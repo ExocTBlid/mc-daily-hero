@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Jubilee Bright Shield",
+    "hero_name": "Jubilee",
+    "hero_code": "47001a",
+    "aspects": [
+      "protection"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-13",
     "title": "Kitty's X-Command",
     "hero_name": "Shadowcat",
