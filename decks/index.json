@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "Groot Aggression Vines",
+    "hero_name": "Groot",
+    "hero_code": "16001a",
+    "aspects": [
+      "aggression"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-15",
     "title": "Star-Lord – Guardians on Call",
     "hero_name": "Star-Lord",

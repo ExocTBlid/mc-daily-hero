@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-16",
+  "title": "Groot Aggression Vines",
+  "hero_code": "16001a",
+  "hero_name": "Groot",
+  "aspects": [
+    "aggression"
+  ],
+  "summary": "Thwart comes from cheap aggression and basic events that keep schemes in check while vines lock down the board. Damage is delivered through Root Stomp lines, Combat Training, and steady attack events backed by low-cost Guardian allies. Helicarrier, dual-aspect resources, and Digging Deep supply the economy to hit curve and rebuild after big turns.",
+  "slots": {
+    "16002": 2,
+    "16003": 2,
+    "16004": 2,
+    "16005": 3,
+    "16006": 1,
+    "16007": 1,
+    "16008": 1,
+    "16009": 1,
+    "16010": 1,
+    "16011": 1,
+    "16019": 1,
+    "16040": 1,
+    "16043": 2,
+    "18011": 1,
+    "25019": 1,
+    "28019": 2,
+    "40060": 2,
+    "01052": 3,
+    "01085": 2,
+    "01053": 2,
+    "01054": 2,
+    "01057": 2,
+    "01055": 2,
+    "01092": 1,
+    "01091": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
