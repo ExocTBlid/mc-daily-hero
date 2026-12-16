@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-15",
+  "title": "Star-Lord – Guardians on Call",
+  "hero_code": "17001a",
+  "hero_name": "Star-Lord",
+  "aspects": [
+    "leadership"
+  ],
+  "summary": "This leadership build swarms cheap allies through Make the Call and Guardians support to clear schemes every turn. Sliding Shot, Element Gun, and Blaze of Glory convert the same ally board into reliable damage once the stage is set. Helicarrier, Quinjet, Get Ready, and Power of Leadership keep the hand and resources flowing so the engine never stalls.",
+  "slots": {
+    "16019": 1,
+    "16047": 1,
+    "17002": 1,
+    "17003": 3,
+    "17004": 2,
+    "17005": 3,
+    "17006": 1,
+    "17007": 2,
+    "17008": 1,
+    "17009": 1,
+    "17010": 1,
+    "17013": 1,
+    "17015": 2,
+    "17020": 1,
+    "17022": 1,
+    "18019": 1,
+    "19020": 1,
+    "20027": 2,
+    "22033": 2,
+    "01067": 1,
+    "01066": 1,
+    "01071": 3,
+    "01069": 2,
+    "01092": 1,
+    "03019": 1,
+    "01072": 2,
+    "01074": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
