@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "Hercules - Olympian Guard",
+    "hero_name": "Hercules",
+    "hero_code": "59001a",
+    "aspects": [
+      "protection"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-16",
     "title": "Groot Aggression Vines",
     "hero_name": "Groot",

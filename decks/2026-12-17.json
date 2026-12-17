@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-17",
+  "title": "Hercules - Olympian Guard",
+  "hero_code": "59001a",
+  "hero_name": "Hercules",
+  "aspects": [
+    "protection"
+  ],
+  "summary": "This Protection list leans on taunts and bait plays to keep schemes down while counter-punches and army swings turn blocked attacks into reliable damage. Signature gear and Son of Zeus lines supply the main offense once the board is stable. Protection resources plus Cho keep the hand fueled inside a tight forty-card shell.",
+  "slots": {
+    "15030": 2,
+    "16017": 1,
+    "42016": 3,
+    "56046": 1,
+    "59008": 1,
+    "59009": 3,
+    "59010": 2,
+    "59011": 2,
+    "59012": 1,
+    "59013": 1,
+    "59014": 1,
+    "59015": 1,
+    "59016": 2,
+    "59017": 1,
+    "60038": 1,
+    "60048": 3,
+    "60050": 3,
+    "60052": 3,
+    "60053": 1,
+    "60054": 1,
+    "01079": 2,
+    "01081": 1,
+    "01077": 2,
+    "09015": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
