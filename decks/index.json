@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "Doctor Strange Mystic Justice",
+    "hero_name": "Doctor Strange",
+    "hero_code": "09001a",
+    "aspects": [
+      "justice"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-17",
     "title": "Hercules - Olympian Guard",
     "hero_name": "Hercules",
