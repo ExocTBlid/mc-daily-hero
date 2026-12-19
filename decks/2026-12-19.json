@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-19",
+  "title": "Quicksilver Leadership Velocity",
+  "hero_code": "14001a",
+  "hero_name": "Quicksilver",
+  "aspects": [
+    "leadership"
+  ],
+  "summary": "Leadership allies and Make the Call keep a steady stream of chump blockers and thwarters while Push Ahead and Save the Day clear side schemes. Sneak Attack, Lead from the Front, and Quicksilver’s own speed events punch through for damage once the board is online. Helicarrier, Triskelion, Quinjet, and leadership resources fund the tempo.",
+  "slots": {
+    "12014": 1,
+    "14002": 1,
+    "14003": 4,
+    "14004": 2,
+    "14005": 2,
+    "14006": 1,
+    "14007": 1,
+    "14008": 1,
+    "14009": 1,
+    "14010": 1,
+    "14011": 1,
+    "21018": 1,
+    "23017": 2,
+    "23018": 1,
+    "29018": 2,
+    "01066": 1,
+    "01067": 1,
+    "03013": 1,
+    "04011": 1,
+    "01069": 2,
+    "01070": 2,
+    "01071": 3,
+    "01072": 2,
+    "01073": 1,
+    "03019": 1,
+    "01092": 1,
+    "01074": 2
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
