@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-20",
+  "title": "Agent Venom: Aggressive Assault",
+  "hero_code": "20001a",
+  "hero_name": "Venom",
+  "aspects": [
+    "aggression"
+  ],
+  "summary": "This aggression Venom packages efficient attack events and Combat Training with the hero guns for a reliable damage plan, while Chase Them Down and Looking for Trouble cover thwart. Helicarrier plus Power of Aggression and Digging Deep keep the resource line steady so Multi-Gun and pistols stay online. Cheap allies like Angela open the board early without bloating the forty-card list.",
+  "slots": {
+    "16043": 2,
+    "18011": 1,
+    "18012": 2,
+    "20002": 2,
+    "20003": 2,
+    "20004": 1,
+    "20005": 3,
+    "20006": 2,
+    "20007": 1,
+    "20008": 1,
+    "20009": 1,
+    "20010": 2,
+    "25014": 1,
+    "25019": 2,
+    "28014": 2,
+    "40060": 2,
+    "52033": 1,
+    "01050": 1,
+    "01051": 1,
+    "01052": 3,
+    "01053": 2,
+    "01055": 2,
+    "01057": 2,
+    "01092": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
