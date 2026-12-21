@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-21",
+  "title": "Guarding the Spider-Verse",
+  "hero_code": "27001a",
+  "hero_name": "Ghost-Spider",
+  "aspects": [
+    "protection"
+  ],
+  "summary": "Defense events and flips soak attacks while turning blocked hits into steady damage, backed by Web-Warrior allies who chip both threat and health. Scheme pressure is handled through cheap thwart events and sticky web control so the board never snowballs. Bracelets, protection resources, and a helicarrier keep hands stocked for repeated kicks and counter swings.",
+  "slots": {
+    "15030": 3,
+    "26018": 2,
+    "27002": 3,
+    "27003": 1,
+    "27004": 3,
+    "27005": 2,
+    "27006": 2,
+    "27007": 1,
+    "27008": 1,
+    "27009": 2,
+    "27010": 1,
+    "27011": 1,
+    "27012": 1,
+    "27014": 3,
+    "27015": 2,
+    "52013": 1,
+    "01075": 1,
+    "01077": 3,
+    "05014": 2,
+    "01079": 2,
+    "01081": 2,
+    "01092": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}

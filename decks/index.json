@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Guarding the Spider-Verse",
+    "hero_name": "Ghost-Spider",
+    "hero_code": "27001a",
+    "aspects": [
+      "protection"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-20",
     "title": "Agent Venom: Aggressive Assault",
     "hero_name": "Venom",
