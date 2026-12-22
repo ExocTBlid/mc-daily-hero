@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-22",
+  "title": "Echo Justice Tape Loop",
+  "hero_code": "60037a",
+  "hero_name": "Echo",
+  "aspects": [
+    "justice"
+  ],
+  "summary": "This build clears schemes with repeated justice thwart events and setup upgrades while Photographic Reflexes, Katana lines, and efficient allies push steady damage. Everyday Hero plus Power of Justice keep plays online so Echo can pivot between board control and finishing blows without stalling.",
+  "slots": {
+    "15013": 2,
+    "15015": 1,
+    "28019": 2,
+    "58014": 1,
+    "60023": 2,
+    "60039": 1,
+    "60041": 2,
+    "60042": 1,
+    "60043": 1,
+    "60044": 1,
+    "60045": 1,
+    "60046": 1,
+    "60047": 1,
+    "60040a": 2,
+    "60040b": 2,
+    "60040c": 2,
+    "01060": 2,
+    "04049": 2,
+    "09038": 2,
+    "01061": 2,
+    "01065": 2,
+    "01062": 2,
+    "01063": 1,
+    "01092": 1,
+    "01087": 2,
+    "01059": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}

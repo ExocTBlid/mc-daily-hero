@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "Echo Justice Tape Loop",
+    "hero_name": "Echo",
+    "hero_code": "60037a",
+    "aspects": [
+      "justice"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-21",
     "title": "Guarding the Spider-Verse",
     "hero_name": "Ghost-Spider",
