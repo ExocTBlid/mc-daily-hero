@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "Widow's Covert Command",
+    "hero_name": "Black Widow",
+    "hero_code": "08001a",
+    "aspects": [
+      "leadership"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-22",
     "title": "Echo Justice Tape Loop",
     "hero_name": "Echo",
