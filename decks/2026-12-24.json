@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-24",
+  "title": "Director's Aggressive Mandate",
+  "hero_code": "50001a",
+  "hero_name": "Maria Hill",
+  "aspects": [
+    "aggression"
+  ],
+  "summary": "Maria Hill leans on S.H.I.E.L.D. allies and package events to clear schemes while Tac Team and Combat Training push steady damage through the villain. Special Funding, Helicarrier, Front Organization, and Power of Aggression keep the hand and board fueled so the aggression package can keep swinging. Chase lines plus kit thwart tools give a reliable scheme answer without leaving the aggression plan.",
+  "slots": {
+    "16043": 1,
+    "25019": 2,
+    "50002": 1,
+    "50003": 2,
+    "50004": 2,
+    "50005": 3,
+    "50006": 1,
+    "50007": 2,
+    "50008": 1,
+    "50009": 1,
+    "50010": 1,
+    "50011": 1,
+    "50023": 1,
+    "50028": 1,
+    "52033": 1,
+    "53035": 1,
+    "54012": 1,
+    "54014": 2,
+    "01083": 1,
+    "01052": 3,
+    "01053": 3,
+    "01055": 2,
+    "01088": 1,
+    "01056": 2,
+    "01092": 1,
+    "01057": 2
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
