@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "Storm Justice Weather Front",
+    "hero_name": "Storm",
+    "hero_code": "36001a",
+    "aspects": [
+      "justice"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2026-12-25",
     "title": "Protective Web-Slinger",
     "hero_name": "Spider-Man",
