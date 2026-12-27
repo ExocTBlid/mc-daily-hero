@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-27",
+  "title": "Cartoon Commander",
+  "hero_code": "30001a",
+  "hero_name": "Spider-Ham",
+  "aspects": [
+    "leadership"
+  ],
+  "summary": "This leadership Spider-Ham leans on cheap allies and Make the Call lines for a reliable thwart plan while Sneak Attack, Lead from the Front, and signature pig swings form the damage plan. Economy stays smooth through Band Together, Digging Deep, Helicarrier, and Quinjet so the board never stalls. Web-warrior friends and Inspired keep the cartoon pressure high at a tight 40 cards.",
+  "slots": {
+    "12011": 1,
+    "21018": 2,
+    "23017": 3,
+    "27023": 1,
+    "29018": 2,
+    "30002": 1,
+    "30003": 2,
+    "30004": 1,
+    "30005": 1,
+    "30006": 2,
+    "30007": 3,
+    "30008": 1,
+    "30009": 2,
+    "30010": 1,
+    "30011": 1,
+    "30021": 1,
+    "40060": 1,
+    "52032": 1,
+    "01067": 1,
+    "03013": 1,
+    "04011": 1,
+    "01071": 3,
+    "01069": 2,
+    "01070": 1,
+    "03019": 1,
+    "01092": 1,
+    "01074": 2
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
