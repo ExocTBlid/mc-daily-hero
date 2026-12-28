@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-28",
+  "title": "Event heavy Hulkling",
+  "hero_code": "56029a",
+  "hero_name": "Hulkling",
+  "aspects": [
+    "justice"
+  ],
+  "summary": "Today's list is a published MarvelCDB deck, “Event heavy Hulkling”. A generated list for this hero did not pass the legality check.",
+  "slots": {
+    "12031": 2,
+    "32019": 1,
+    "40027": 1,
+    "40059": 1,
+    "41015": 3,
+    "51015": 2,
+    "56030": 1,
+    "56031": 1,
+    "56032": 1,
+    "56033": 1,
+    "56034": 1,
+    "56035": 1,
+    "56036": 1,
+    "56037": 3,
+    "56038": 2,
+    "56039": 2,
+    "56040": 1,
+    "58012": 1,
+    "58016": 3,
+    "01083": 1,
+    "01084": 1,
+    "01086": 2,
+    "01088": 1,
+    "01089": 1,
+    "01090": 1,
+    "04049": 2,
+    "08013": 2
+  },
+  "source": "marvelcdb",
+  "fallback_decklist_id": 70745,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
