@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-29",
+  "title": "Falcon Winged Assault",
+  "hero_code": "53001a",
+  "hero_name": "Falcon",
+  "aspects": [
+    "aggression"
+  ],
+  "summary": "This aggression Falcon clears schemes with cheap thwart events and hero aerial tools while stacking attack through combat upgrades and efficient allies. Aspect resources plus a Helicarrier keep cards flowing so the damage plan stays online every turn. Steady dual-lane pressure controls the board without overextending.",
+  "slots": {
+    "10014": 2,
+    "10016": 2,
+    "13012": 1,
+    "16043": 2,
+    "18011": 1,
+    "18012": 2,
+    "25019": 2,
+    "28014": 2,
+    "53002": 1,
+    "53003": 2,
+    "53004": 2,
+    "53005": 2,
+    "53006": 1,
+    "53007": 1,
+    "53008": 1,
+    "53009": 1,
+    "53010": 1,
+    "53011": 1,
+    "53012": 1,
+    "53013": 1,
+    "01050": 1,
+    "01051": 1,
+    "01052": 3,
+    "01053": 2,
+    "01055": 2,
+    "01092": 1,
+    "01057": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
