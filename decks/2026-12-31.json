@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-31",
+  "title": "Ant-Man Pool Swarm",
+  "hero_code": "12001a",
+  "hero_name": "Ant-Man",
+  "aspects": [
+    "pool"
+  ],
+  "summary": "This build uses size shifts and ant swarms for reliable thwarting plus burst damage, backed by basic resource generators and Helicarrier economy. Pool cards supply recovery and flexible combat so Ant-Man can pivot between schemes and the villain. Thematic allies like Yellow Jacket plus S.H.I.E.L.D. support keep the board stable.",
+  "slots": {
+    "10019": 2,
+    "12002": 1,
+    "12003": 2,
+    "12004": 1,
+    "12005": 2,
+    "12006": 2,
+    "12007": 3,
+    "12008": 1,
+    "12009": 2,
+    "12010": 1,
+    "12020": 1,
+    "12033": 2,
+    "13018": 1,
+    "13024": 1,
+    "28019": 1,
+    "40060": 2,
+    "44021": 2,
+    "44029": 1,
+    "44043": 1,
+    "56019": 1,
+    "01088": 1,
+    "01089": 1,
+    "01090": 1,
+    "01092": 1,
+    "01085": 2,
+    "01087": 2,
+    "01083": 1,
+    "01084": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}
