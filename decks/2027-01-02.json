@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-02",
+  "title": "Psylocke Psi-Guard",
+  "hero_code": "41001a",
+  "hero_name": "Psylocke",
+  "aspects": [
+    "protection"
+  ],
+  "summary": "This protection build thwarts through Mental Detection, Telepathic Suggestion, and Bait and Switch while allies and Cerebro-style setup keep the board clear. Damage comes from Flurry of Blades, Psi-Flail Strike, and Counter-Punch after sturdy defenses. Power of the Mind plus flexible basic resources fuel consistent plays and upgrades.",
+  "slots": {
+    "15030": 2,
+    "32013": 1,
+    "32019": 1,
+    "34033": 2,
+    "40028": 3,
+    "40029": 1,
+    "41003": 1,
+    "41004": 3,
+    "41005": 3,
+    "41006": 2,
+    "41007": 2,
+    "41008": 1,
+    "41009": 1,
+    "41010": 1,
+    "41011": 1,
+    "41024": 2,
+    "41032": 2,
+    "41033": 1,
+    "45020": 1,
+    "41002a": 2,
+    "01079": 2,
+    "01088": 1,
+    "01089": 1,
+    "01090": 1,
+    "01075": 1,
+    "01081": 2,
+    "01077": 1
+  },
+  "source": "generated",
+  "fallback_decklist_id": null,
+  "card_data_rev": "055b6b427854287943ffa025adf8c39b44494fbf"
+}

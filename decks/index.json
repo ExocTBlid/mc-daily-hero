@@ -1,5 +1,15 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "Psylocke Psi-Guard",
+    "hero_name": "Psylocke",
+    "hero_code": "41001a",
+    "aspects": [
+      "protection"
+    ],
+    "source": "generated"
+  },
+  {
     "date": "2027-01-01",
     "title": "Wonder Man Justice Spotlight",
     "hero_name": "Wonder Man",
